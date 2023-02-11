@@ -1,6 +1,3 @@
 
 
-# README assets
-
-https://user-images.githubusercontent.com/8105528/218238682-f10edcdf-3b0e-404d-bb4a-fb98b9dad923.mov
-
+![hammerspoon-reload-config](https://user-images.githubusercontent.com/8105528/218239932-bd9b9f81-2b7e-4cf6-86e3-a8dddfb11ab1.gif)
